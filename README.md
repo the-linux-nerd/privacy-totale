@@ -23,6 +23,19 @@ powershell -ExecutionPolicy Bypass -File diagnosi.ps1
 Ogni controllo dà `[  OK  ]`, `[ !!!! ]` ( si può fare, ma leggi l'avviso ) o `[  NO  ]`
 ( da risolvere prima di cominciare ), con il consiglio per sistemarlo.
 
+`verifica-kali.sh` ( GNU/Linux e macOS ) verifica l'immagine di Kali che hai scaricato. Lancialo
+nella cartella dove ci sono la ISO, `SHA256SUMS` e `SHA256SUMS.gpg`:
+
+```
+bash verifica-kali.sh kali-linux-AAAA.N-installer-amd64.iso
+```
+
+Non contiene impronte scritte a mano. Ogni volta scarica la chiave di Kali e controlla che la
+sua impronta sia la stessa su tre fonti indipendenti: il server di Kali, la
+[documentazione ufficiale](https://www.kali.org/docs/introduction/download-official-kali-linux-images/)
+e il keyserver keys.openpgp.org. Dopo verifica la firma di `SHA256SUMS` e l'impronta della tua
+ISO. Usa un portachiavi temporaneo, e il tuo non lo tocca.
+
 ## Licenza
 
 GPL-3.0
