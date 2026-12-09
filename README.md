@@ -20,10 +20,10 @@ Su **GNU/Linux** e **macOS**, da un terminale nella cartella dello script:
 bash diagnosi.sh
 ```
 
-Ogni controllo dà `[  OK  ]`, `[ !!!! ]` ( si può fare, ma leggi l'avviso ) o `[  NO  ]`
-( da risolvere prima di cominciare ), con il consiglio per sistemarlo.
+Ogni controllo dà `[  OK  ]`, `[ !!!! ]` (si può fare, ma leggi l'avviso) o `[  NO  ]`
+(da risolvere prima di cominciare), con il consiglio per sistemarlo.
 
-`verifica-kali.sh` ( GNU/Linux e macOS ) verifica l'immagine di Kali che hai scaricato. Lancialo
+`verifica-kali.sh` (GNU/Linux e macOS) verifica l'immagine di Kali che hai scaricato. Lancialo
 nella cartella dove ci sono la ISO, `SHA256SUMS` e `SHA256SUMS.gpg`:
 
 ```
