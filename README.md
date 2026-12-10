@@ -2,6 +2,12 @@
 
 Il codice del libro «Privacy totale» di The Linux Nerd: script ed esempi, capitolo per capitolo.
 
+Ogni capitolo ha la sua cartella, e quello che serve a più capitoli sta in `comune/`. Le
+cartelle, nell'ordine del libro:
+
+- `setup/` — Setup dell'ambiente di lavoro;
+- `comune/` — script e materiali di più capitoli.
+
 ## setup/ — Setup dell'ambiente di lavoro
 
 `diagnosi` controlla se il tuo computer è pronto per la macchina virtuale Kali del libro:
