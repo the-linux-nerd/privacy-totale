@@ -6,6 +6,7 @@ Ogni capitolo ha la sua cartella, e quello che serve a più capitoli sta in `com
 cartelle, nell'ordine del libro:
 
 - `setup/` — Setup dell'ambiente di lavoro;
+- `osint/` — Autovalutazione della privacy con OSINT;
 - `comune/` — script e materiali di più capitoli.
 
 ## setup/ — Setup dell'ambiente di lavoro
@@ -41,6 +42,20 @@ sua impronta sia la stessa su tre fonti indipendenti: il server di Kali, la
 [documentazione ufficiale](https://www.kali.org/docs/introduction/download-official-kali-linux-images/)
 e il keyserver keys.openpgp.org. Dopo verifica la firma di `SHA256SUMS` e l'impronta della tua
 ISO. Usa un portachiavi temporaneo, e il tuo non lo tocca.
+
+## osint/ — Autovalutazione della privacy con OSINT
+
+`pwnedpasswords.sh` (GNU/Linux e macOS) controlla se una password compare nei leak, con il
+servizio Pwned Passwords. Lancialo senza argomenti e scrivi le password una alla volta, senza che
+compaiano a schermo; una riga vuota per finire:
+
+```
+bash pwnedpasswords.sh
+```
+
+La password non esce dal tuo computer. Lo script ne calcola l'impronta SHA-1, al servizio manda
+solo i primi cinque caratteri e il confronto lo fa in locale. Non la prende come argomento, così
+non finisce nella cronologia della shell, e non la stampa mai.
 
 ## Licenza
 
